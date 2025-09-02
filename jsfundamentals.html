@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>before script</p>
+     <script>
+        alert('hello, World!');
+        alert("I'm javascript");
+        alert('hello');
+        alert('World');  /*  js */
+             /* without using semicolon */
+          alert('hello')
+        alert('World')
+        "use strict";
+        x=3.14;
+        /*Variable */
+      let message;
+      message='hello!';
+      alert(message);
+       /*variable and assignment in One line */
+    let message1='hello';
+    alert(message1);
+    let name1='John'; age=25; message='Hello';
+    alert(name1);
+     alert(age);
+      alert(message);
+                        /* CONSTANTS*/
+       const cars=['BMW','Mercedes','Alto'];
+       cars[0]='Toyota';
+       alert(cars[0]);                 
+cars.push('Volvo');
+alert(cars);
+let name= 'john';
+alert(`Hello ${name}`);
+                               // Bolean
+let isGreater = 4>1;
+alert(isGreater);
+let isSmaller = 1<5;
+alert(isSmaller);
+                            //   Undefined
+let age;
+alert(age);
+let value = true;
+alert(value);
+    //  string conversion
+value = String(value);
+alert(typeof value);
+
+        //    Number conversion
+let str="123";
+alert (typeof str);
+let num= Number(str);
+alert(typeof num);  
+let age= number;
+alert(age);
+ let Number;
+alert (  Number("    123    ") );
+alert (  Number(true) );
+alert (  Number('123z') );
+alert (  Number(false) );
+alert(5%2);
+                 // string concatination  with binary+
+let s= "my" + "string";
+alert(s);
+alert('1'+ 2);
+alert(1+'2');
+
+alert('2'+1);
+
+
+            // Numeric conversion unary+
+let y=-2;  
+alert(+y);
+
+alert(+true);
+
+alert(+"");
+ a=1;
+  b=2;
+   c=3 - (a=b+1);
+   alert(a);
+   alert(c);
+                   //    modify-in-place
+//    let n=5;   n+=2;
+//    alert(n);
+let n=5;   n+=2;  n*=2;
+let counter = 1;
+let a = ++counter; // (*)
+
+alert(a);
+alert(0==false);
+alert(""==false);
+alert(0===false);
+alert(null==undefined);
+alert(null===undefined);
+
+let year=prompt("Enter the year");
+if (year==2015) alert("You are right");
+            //   Several condition else-if
+let year=prompt('Enter the year?','');
+if (year==2015) {
+    alert("You are right");
+}else{
+    alert("you are wrong");
+} 
+alert(year);
+        //  Conditional operator
+        let accessallow;
+        let Age=prompt('Enter your age?','');
+        if(age>18){
+            accesssallow=true;
+            alert("accesss allowed");
+        }
+        else{
+              alert("accesss not  allowed");
+            accessallow=false;
+        }
+        alert(accessallow);
+
+
+        let accessallowed =(age>18)?true:false;
+        alert(accessallowed);
+        let age=prompt('age?',17);
+        let message=(age<3)?'Hi baby':
+        (age<18)?'Hello': (age<100)?'Greetings':
+        "What an unusual age";
+        alert(message);
+                // Nullish Coalescing Operator
+
+                //  let user ;
+        // alert(user?? 'Anonymous');   return Anonymous
+        // let user = 'John';
+        // alert(user?? 'Anonymous');   //return John
+        //  let firstname= null;
+        //  let lastname = null;
+        //  let nickname= 'superstar';
+        //  alert(firstname??lastname??nickname??'Anonymous');
+        //  let height = 0;
+        //  alert (height||100);
+        //   alert (height??100);
+        //  let height=null;
+        //  let width= null;
+        //  let area=(height??100)*(width??50);
+        //  alert(area);
+        // let username='John'
+      
+        // function showmessage(){
+        //  username='pete';
+        // }
+        // let message= 'hello'+username;
+        // alert(message);
+        // alert(username);
+        // showmessage();
+        // alert(username);
+        // function showmessage(from,text){
+        //     from='*'+from+ '*';
+        //     alert= (from + ':' + text);
+        // }
+        // let from='Ann';
+        // showmessage(from,"hello!");
+        // alert(from);
+        // function sum(a,b){
+        //     return a+b;
+        // }
+        // let result=sum(1,2);
+        // alert(result);
+        // let sayHi= function(){
+        //     alert("hello");
+        // };
+        // alert(sayHi);
+        // function ask(question,yes,no){
+        //     if (confirm(question))yes()
+        //     else no();
+        // } function showOk(){
+        //     alert("you agreed.");
+        // }
+        //  function showcancel(){
+        //     alert("you  dont agreed.");
+        // }
+        // ask("Do you agree?",showOk,showcancel);
+           
+
+
+
+
+
+</script>
+
+    <p>before script</p>
+</body>
+</html>
